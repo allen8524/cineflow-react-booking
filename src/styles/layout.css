@@ -220,6 +220,14 @@
 }
 
 @media (max-width: 900px) {
+  .storefront-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .storefront-footer__brand {
+    grid-column: 1 / -1;
+  }
+
   .storefront-navbar {
     align-items: flex-start;
     flex-direction: column;
@@ -244,5 +252,24 @@
   .storefront-account-nav .menu-cta {
     min-height: 36px;
     padding: 0 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .storefront-footer__grid {
+    gap: 20px 16px;
+  }
+
+  .storefront-footer__brand {
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .storefront-footer__brand-copy {
+    overflow-wrap: anywhere;
+  }
+
+  .storefront-footer__bottom {
+    flex-wrap: wrap;
   }
 }
